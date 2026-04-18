@@ -1,0 +1,8 @@
+﻿{
+"env": {
+"ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
+"ANTHROPIC_AUTH_TOKEN": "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",
+"ANTHROPIC_API_KEY": "",
+"ANTHROPIC_DEFAULT_SONNET_MODEL": "openai/gpt-oss-120b:free"
+}
+}

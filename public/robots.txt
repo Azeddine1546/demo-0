@@ -1,0 +1,14 @@
+Sitemap: https://yoga-for-beginners-ebook.vercel.app/sitemap.xml
+User-agent: *
+Allow: /
+
+# Disallow admin and private paths
+Disallow: /admin/
+Disallow: /private/
+Disallow: /download/thanks*
+
+# Allow all other content
+Allow: /*
+
+# Crawl-delay for better performance
+Crawl-delay: 10
